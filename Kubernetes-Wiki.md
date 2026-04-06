@@ -1,4 +1,3 @@
-
 Welcome to your **Kubernetes Wiki**! 🎉
 
 Here's an interactive homepage for your repo at [[github.com/arumullayaswanth/Kubernetes](https://github.com/arumullayaswanth/Kubernetes)](https://github.com/arumullayaswanth/Kubernetes). You can click any card or topic to dive deeper — I'll explain that area in detail.
